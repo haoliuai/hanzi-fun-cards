@@ -7,7 +7,7 @@ import re
 import time
 import urllib.request
 
-API_KEY = "sk-cp-6AMb7ODqVW7sgIn3o_o4WbLmTXfupTwhUMjamMQHG2qSeZ8S87n6fQ_ESHd18Z1A3Tu6z3A9jobdptU63TqXXGIKwzncx8yaMpKO-_JM0K9C67DSxiMQ228"
+API_KEY = os.environ.get("MINIMAX_API_KEY", "")
 API_URL = "https://api.minimaxi.com/v1/image_generation"
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "public", "images")
 CARDS_JS = os.path.join(os.path.dirname(__file__), "..", "src", "data", "cards.js")
